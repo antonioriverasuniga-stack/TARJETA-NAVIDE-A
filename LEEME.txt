@@ -1,0 +1,45 @@
+INVITACIÓN DE BODA ELECTRÓNICA · JUANA & PEDRO
+===============================================
+
+CÓMO VERLA
+----------
+1. Descomprime el ZIP.
+2. Abre el archivo index.html con Chrome, Safari, Edge o Firefox (doble clic).
+3. Toca el sello para abrir: inicia la música y los fuegos artificiales.
+
+CONTENIDO
+---------
+index.html        Estructura de la tarjeta (2 páginas)
+css/styles.css    Diseño, colores y adaptación a celular, tablet y PC
+js/main.js        Datos de la boda, páginas, cuenta regresiva, calendario
+js/fireworks.js   Fuegos artificiales (canvas)
+js/music.js       Música de boda y sonidos (generados en el navegador)
+assets/novios.jpg Foto de los novios (para cambiarla, reemplaza este archivo
+                  por otra foto con el mismo nombre)
+
+CÓMO CAMBIAR LOS DATOS
+----------------------
+Abre js/main.js: al inicio está el bloque CONFIGURACIÓN.
+  - novia / novio ........ nombres
+  - fecha ................ año, mes, día, hora (24 h) y minutos
+  - zona ................. zona horaria del evento (Perú: '-05:00')
+  - lugar ................ nombre del local
+  - mapaUrl .............. enlace exacto de Google Maps (recomendado)
+  - whatsapp ............. número para confirmar asistencia, con código de
+                           país, ej. '51999999999'. Si lo dejas vacío, el
+                           botón "Confirmar asistencia" no aparece.
+
+COMPARTIRLA POR ENLACE
+----------------------
+Sube la carpeta completa a un hosting gratuito (Netlify Drop, GitHub Pages,
+Vercel) y comparte el enlace por WhatsApp. Las tipografías se cargan de
+Google Fonts cuando hay internet; sin conexión se usan tipografías de
+respaldo y todo sigue funcionando.
+
+NOTAS
+-----
+- El navegador solo permite reproducir audio después de un toque; por eso
+  existe el sello de apertura.
+- En iPhone, el modo silencio (interruptor lateral) también silencia la
+  música de las páginas web.
+- Se puede tocar cualquier parte de la tarjeta para lanzar un cohete.
